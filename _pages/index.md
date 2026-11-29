@@ -13,7 +13,7 @@ header:
           url: "https://www.linkedin.com/in/robert-marlow-301779222/"
         - label: "Research"
           url: "https://www.mohalalab.org/"
-excerpt: "I'm Robert, a mechanical engineering MS student at UCLA. I'm interested in all sorts of robotics, wearable devices, controls, and origami. These are some of my past experiences and projects."
+excerpt: "I'm Robert, a mechanical engineering MS student at UCLA. I'm interested in all sorts of robots, medical devices, controls, and mechatronics. These are some of my past experiences and projects."
 feature_row_0:
   - image_path: /assets/images/dzr-logo.svg
     image_caption: "Summer 2026-Present"
