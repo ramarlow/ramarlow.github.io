@@ -7,7 +7,7 @@ author_profile: true
 header:
     teaser: /assets/images/triton-logo-rev.svg
 excerpt: "I had a really fun time returning as an intern to [Triton](https://tritonroboticendoscopy.com/) in the summer of 2024. I rejoined the endoscopy team to improve and expand testing capabilities, support manufacturing and documentation efforts, and also wrote a tool for analyzing roslogs of robot telemetry."
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-1
 classes: wide
 gallery:
   - image_path: /assets/images/sphincter-fixture.jpg
@@ -20,6 +20,8 @@ gallery-1:
   - image_path: /assets/images/rigidizer-shell.jpg
     alt: "Redesigned shell of the device"
 ---
+**Confidentiality Notice:** Shared content and pictures are limited to non-proprietary materials approved for public release; some technical details are omitted to protect trade secrets, and content will be promptly updated or removed upon [request](mailto:rob.a.marlow@gmail.com).{: .notice}
+
 I had a really fun time returning as an intern to [Triton](https://tritonroboticendoscopy.com/){:target="_blank"} in the summer of 2024. I rejoined the endoscopy team to improve and expand testing capabilities, support manufacturing and documentation efforts, and also wrote a tool for analyzing roslogs of robot telemetry. Thanks to my previous experience at Triton, I was able to jump straight into many of my projects during this second internship. My first task was conducting device fatigue failure testing to evaluate different polymer layers for the endoscope body. This consisted not only of executing automated motor driving test scripts and recording results, but also of doubling our testing capacity by building a second set of test fixtures so units could be run on multiple capital robots simultaneously. 
 
 After the initial couple weeks of design sprint yielded a successful construction, I continued working with the fixtures to make some design changes based on my experiences as a user. Later on in the leadup to V&V testing I also reran the testing procedures on a new software release to find and report bugs, some of which had the potential to accidentally destroy devices or damage equipment. 
