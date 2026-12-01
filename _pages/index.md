@@ -48,17 +48,9 @@ feature_row_1:
 
   - image_path: /assets/images/b3-finished.jpg
     image_caption: "Fall 2025-Spring 2026"
-    title: "Legally Distinct Sphere Robot"
+    title: "Sphere Robot"
     excerpt: "The ASME club at UCLA does a bunch of fun projects every year, one of which was a non-copyright-specific spherical robot with a dome shaped head. I joined the power systems team and helped out designing and building the electronics inside the body and head. `Power Management` `Motor Selection` `Mechatronics`"
     url: "/projects/b3"
-    btn_label: "Read More"
-    btn_class: "btn--warning"
-
-  - image_path: /assets/images/display-finished.png
-    image_caption: "Spring 2025"
-    title: "Rover Display Platform"
-    excerpt: "Wisconsin Robotics decided to retire their long-serving rover at the end of the 2024 URC season to make way for a full redesign, so we got permission to display the old one in the ME building, for which I helped build a display platform. `Woodworking` `Laser Cutting` `Project Logistics`"
-    url: "/projects/platform"
     btn_label: "Read More"
     btn_class: "btn--warning"
 
@@ -67,14 +59,6 @@ feature_row_1:
     title: "Powered Shopping Cart"
     excerpt: "A teammate and I thought it'd be fun to build our own take on a classic William Osman video by attaching hoverboard hub motors to a (legally acquired) shopping cart. `BLDC Motor Control` `Waterjet Cutting` `FEA` `Electrical Safety`"
     url: "/projects/cart"
-    btn_label: "Read More"
-    btn_class: "btn--warning"
-
-  - image_path: /assets/images/casting-landscape.jpg
-    image_caption: "Fall 2024"
-    title: "Brass Animal Castings"
-    excerpt: "My favorite project from UW's Engineering metal casting class was 3 replicas of an ancient Chinese wine vessel, which I cast in silicon brass using a lost PLA investment process. `Investment Casting` `DFM` `Mesh Sculpting` `Mold Design`"
-    url: "/projects/casting"
     btn_label: "Read More"
     btn_class: "btn--warning"
 
@@ -126,21 +110,6 @@ feature_row_1:
     btn_label: "Read More"
     btn_class: "btn--warning"
 
-  - image_path: /assets/images/arm-collage.png
-    image_caption: "Fall 2021-2022"
-    title: "Humanoid Robotic Arm"
-    excerpt: "Also as part of Wisconsin Robotics, this project's goal was mostly to move around, interact with people or objects, and look cool. `PID Control` `Inverse Kinematics` `Joint Design` `ESP32` `STEM Outreach`"
-    url: "/projects/arm"
-    btn_label: "Read More"
-    btn_class: "btn--warning"
-
-  - image_path: /assets/images/trolley.jpg
-    image_caption: "Fall 2021"
-    title: "Autonomous Trolley"
-    excerpt: "The Intro to Mechanical Engineering course focused around building an obstacle-avoiding trolley using an Arduino and custom gearbox, and custom lightweight chassis. `Prototyping` `Circuit Design` `Signal Processing` `Arduino`"
-    url: "/projects/trolley"
-    btn_label: "Read More"
-    btn_class: "btn--warning"
 ---
 
 {% include feature_row id="intro" type="center" %}
