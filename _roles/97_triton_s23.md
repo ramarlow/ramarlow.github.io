@@ -15,7 +15,8 @@ gallery:
   - image_path: /assets/images/fixture-real.png
     alt: "Photo of the constructed test fixture"
 ---
-**Confidentiality Notice:** Shared content and pictures are limited to non-proprietary materials approved for public release; some technical details are omitted to protect trade secrets, and content will be promptly updated or removed upon [request](mailto:rob.a.marlow@gmail.com).{: .notice}
+**Confidentiality Notice:** Shared content and pictures are limited to non-proprietary materials approved for public release; some technical details are omitted to protect trade secrets, and content will be promptly updated or removed upon [request](mailto:rob.a.marlow@gmail.com).
+{: .notice}
 
 [Triton](https://tritonroboticendoscopy.com/){:target="_blank"}, a division of Neptune Medical, is working to make a robotically-controlled endoscope using Neptune's really cool [rigidizing technology](https://gipathfinder.com/technology/){:target="_blank"}. I was lucky enough to work there over the summer of 2023, where I helped design and implement tests and equipment for use with flexible composite medical catheters. 
 

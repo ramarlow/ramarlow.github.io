@@ -15,7 +15,8 @@ gallery:
   - image_path: /assets/images/dzr-proto-2.png
     alt: "[AI EDITED (cleanup)] Photo of the prototype packaged system."
 ---
-**Confidentiality Notice:** Shared content and pictures are limited to non-proprietary materials approved for public release; some technical details are omitted to protect trade secrets, and content will be promptly updated or removed upon [request](mailto:rob.a.marlow@gmail.com). {: .notice}
+**Confidentiality Notice:** Shared content and pictures are limited to non-proprietary materials approved for public release; some technical details are omitted to protect trade secrets, and content will be promptly updated or removed upon [request](mailto:rob.a.marlow@gmail.com).
+{: .notice}
 
 [Dropzone Robotics](https://www.dropzonerobotics.com/) builds a wearable on-edge perception system for medical documentation in chaotic and harsh environments. I was brought on to own design and packaging of the hardware on which everything runs, with emphasis on component selection and thermal management through an active cooling system. I worked as the primary designer with input from the company's CEO and from consulting specialists in industrial design, ergonomics, and AI, allowing me to bring the first package online just over two months from starting.
 
