@@ -7,7 +7,7 @@ author_profile: true
 header:
     teaser: /assets/images/triton-logo-rev.svg
 excerpt: "I had a really fun time returning as an intern to [Triton](https://tritonroboticendoscopy.com/) in the summer of 2024. I rejoined the endoscopy team to improve and expand testing capabilities, support manufacturing and documentation efforts, and also wrote a tool for analyzing roslogs of robot telemetry."
-last_modified_at: 2026-12-1
+last_modified_at: 2026-12-3
 classes: wide
 gallery:
   - image_path: /assets/images/sphincter-fixture.jpg
@@ -20,9 +20,6 @@ gallery-1:
   - image_path: /assets/images/rigidizer-shell.jpg
     alt: "Redesigned shell of the device"
 ---
-**Confidentiality Notice:** Shared content and pictures are limited to non-proprietary materials approved for public release; some technical details are omitted to protect trade secrets, and content will be promptly updated or removed upon [request](mailto:rob.a.marlow@gmail.com).
-{: .notice}
-
 I had a really fun time returning as an intern to [Triton](https://tritonroboticendoscopy.com/){:target="_blank"} in the summer of 2024. I rejoined the endoscopy team to improve and expand testing capabilities, support manufacturing and documentation efforts, and also wrote a tool for analyzing roslogs of robot telemetry. Thanks to my previous experience at Triton, I was able to jump straight into many of my projects during this second internship. My first task was conducting device fatigue failure testing to evaluate different polymer layers for the endoscope body. This consisted not only of executing automated motor driving test scripts and recording results, but also of doubling our testing capacity by building a second set of test fixtures so units could be run on multiple capital robots simultaneously. 
 
 After the initial couple weeks of design sprint yielded a successful construction, I continued working with the fixtures to make some design changes based on my experiences as a user. Later on in the leadup to V&V testing I also reran the testing procedures on a new software release to find and report bugs, some of which had the potential to accidentally destroy devices or damage equipment. 
@@ -34,3 +31,6 @@ My longest-term project this time was expanding on a python notebook used to ana
 
 The last small side-project that I worked on was improving on my compact rigidizing device from the previous summer's internship. I was happy to learn that a few copies of my prototype had been made to fill demands, but also learned that assembling them had been "a real pain" due to inconsistencies between fittings causing alignment issues. I addressed these complaints by redesigning the inner geometry of the cosmetic shell to accommodate more angular error and reduce weight overall, then printed and assembled a few more units and more fully documented the process so it wouldn't be as bad in the future.
 {% include gallery id="gallery-1" caption="Images of the handheld rigidizer showing the internal fittings and new casing" %}
+
+**Confidentiality Notice:** Shared content and pictures are limited to non-proprietary materials approved for public release; some technical details are omitted to protect trade secrets, and content will be promptly updated or removed upon [request](mailto:rob.a.marlow@gmail.com).
+{: .notice}
