@@ -9,17 +9,17 @@ search: false
 @import "minimal-mistakes"; // main partials
 
 .page__content {
-  font-size: $type-size-6;
+  font-size: 0.85em;
   line-height: 1.5;
 
   h2 {
-    font-size: $type-size-5;
+    font-size: $type-size-4;
     padding-bottom: 0.1em;
     margin: 1.6em 0 0.6em;
   }
 
   h3 {
-    font-size: $type-size-6;
+    font-size: 1.1em;
     margin: 1.2em 0 0.1em;
     .unbold { font-weight: normal; }
   }
@@ -31,7 +31,7 @@ search: false
 
   table { font-size: 1em; }
   code { 
-    color: $warning-color;
+    color: mix($warning-color, $text-color, 40%);
     font-weight: bold;
   }
 }
