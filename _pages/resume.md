@@ -75,7 +75,6 @@ Bachelor of Science, Mechanical Engineering, May 2025
 
 ## **Skills**
 
-|     |     |
 | :-- | :-- |
 | **Design/Analysis** | DFM, GD&T, FMEA, FEA, Electrical Schematics, PCB Design, Component Selection, Sheet Metal |
 | **Software** | SolidWorks, Onshape, Inventor, KiCad, Minitab, Excel, LabVIEW, OpenSim, [EES](https://fchartsoftware.com/ees/){:target="_blank"}, LaTeX |
