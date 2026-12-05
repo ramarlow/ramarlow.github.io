@@ -5,9 +5,9 @@ permalink: /projects/seniordes
 toc: false
 author_profile: true
 header:
-    teaser: /assets/images/drill-brushless.jpg
+    teaser: /assets/images/drill-collage.png
 excerpt: "For our capstone design project, some robotics teammates and I have been designing the soil extraction and testing capabilities for a competitive mock-Mars rover."
-last_modified_at: 2026-6-1
+last_modified_at: 2026-12-5
 classes: wide
 gallery:
   - image_path: /assets/images/drill-v1.jpg
@@ -28,6 +28,8 @@ gallery1:
     alt: "Diagram of connections between the science system and rover"
   - image_path: /assets/images/fluoro-carousel.jpg
     alt: "Full science system mounted on the underside of the rover"
+  - image_path: /assets/images/wrover-26.jpg
+    alt: "Drill assembly deployed in competition on Wisconsin Robotics' 2026 Rover 'Forward'"
 ---
 The main project for Wisconsin Robotics—UW-Madison's competitive robotics team—is a scaled-down Mars rover that competes in the [University Rover Challenge](https://urc.marssociety.org/home){:target="_blank"}. Just like the real rovers, ours is required to extract and test subsurface regolith (loose rock and dust) samples and analyze them for signs of life. For our capstone design project, some robotics teammates and I took on the task of designing a soil drill and fluorometer to accomplish this portion of the mission. My primary responsibility was the mechanical design and testing of the drill, which includes the rotary auger to move soil and the insertion mechanism to drive the drill into the ground.
 
@@ -41,4 +43,4 @@ The sheathed auger, insertion mechanism, and sample chute on the drill each went
 ![image-left](/assets/images/fluoro-poster.png){: width="30%" .align-left}
 During the second half of the project my focus shifted from design to integration onto the full rover, both physically and electrically. Our system relied on a combination of brushless motors for higher power or precision components and brushed motors for mostly fluid pumping, all of which had to be transitioned from our benchtop setup to the rover's onboard driver boards. During this phase I got very familiar with VESC tool, the configuration software for our motor drivers, and wrote some ROS2 nodes to connect our system to teleoperation and broadcast incoming data. We also worked with the client to establish a set of capabilities for a custom PCB that would read from the soil probes and fluorometer, as well as a ultraviolet spectrophotometer they had built for DNA detection. 
 
-{% include gallery id="gallery1" caption="Planned functional diagram and physical mounting of the system" %}
+{% include gallery id="gallery1" caption="Planned functional diagram and physical mounting of the system on the rover" %}

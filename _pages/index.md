@@ -18,7 +18,7 @@ feature_row_0:
   - image_path: /assets/images/dzr-logo.svg
     image_caption: "Summer 2026-Present"
     title: "Dropzone Robotics Internship"
-    excerpt: "[Dropzone Robotics](https://www.dropzonerobotics.com/) builds a wearable on-edge perception system for medical documentation in chaotic and harsh environments. I was brought on to own design and packaging of the hardware on which everything runs, with emphasis on component selection and thermal management through an active cooling system. `Thermal Management` `Electronics Enclosures` `Component Selection` `DFM` `Validation Testing`"
+    excerpt: "[Dropzone Robotics](https://www.dropzonerobotics.com/) builds a wearable on-edge perception system for medical documentation in chaotic and harsh environments. I was brought on to own design and packaging of the hardware on which everything runs, with emphasis on component selection and thermal management through an active cooling system. `Thermal Management` `Electronics Enclosures` `Component Selection` `Trade Studies` `DFM` `Validation Testing`"
     url: "/roles/dropzone"
     btn_label: "Read More"
     btn_class: "btn--warning"
@@ -62,7 +62,7 @@ feature_row_1:
     btn_label: "Read More"
     btn_class: "btn--warning"
 
-  - image_path: /assets/images/drill-brushless.jpg
+  - image_path: /assets/images/drill-collage.png
     image_caption: "Fall 2024-Spring 2025"
     title: "Mars Rover Drill"
     excerpt: "For our capstone design project, some robotics teammates and I have been designing the soil extraction and testing capabilities for a competitive mock-Mars rover. `Requirements Development` `Motor Selection` `Reliability Testing` `Subsystem Integration` `Iterative Prototyping`"
@@ -71,7 +71,7 @@ feature_row_1:
     btn_class: "btn--warning"
 
   - image_path: /assets/images/weeblebot.jpg
-    image_caption: "Spring 2024-2025"
+    image_caption: "Spring 2024-Spring 2025"
     title: "Weeblebot"
     excerpt: "I worked with a couple fellow undergrads in the BADGER Lab on the ongoing weeblebot project, a two-wheeled robot that balances passively from its unique drivetrain geometry. `ROS/ROS2` `Linux` `Docker` `Dynamic Systems` `State Estimation` `Python`"
     url: "/projects/weeblebot"
@@ -79,7 +79,7 @@ feature_row_1:
     btn_class: "btn--warning"
 
   - image_path: /assets/images/battlebot.png
-    image_caption: "Spring 2023-2024"
+    image_caption: "Spring 2023-Spring 2024"
     title: "Mini Battlebots"
     excerpt: "As part of Wisconsin Robotics, the Outreach/Minibots subteam built a set of child-safe nonlethal battlebots that engage in “sparring” by whacking each other with plastic squeaky hammers. `Team Leadership` `PCB Design (EasyEDA)` `Laser Cutting` `STEM Outreach`"
     url: "/projects/battlebots"
@@ -103,7 +103,7 @@ feature_row_1:
     btn_class: "btn--warning"
 
   - image_path: /assets/images/signal.jpg
-    image_caption: "Fall 2021-2023"
+    image_caption: "Fall 2021-Fall 2023"
     title: "Turn Signal Light"
     excerpt: "This project was originally the product of a semester-long design prompt to make something interesting using a microcontroller. It consists of some LEDs stuck to my hand that I can light up in different patterns to signal turns when bicycling at night. `PCB Design (KiCAD)` `SLA Printing` `IC Communication (I2C, SPI, UART)` `Soldering` `Electrical Debugging` `ESP32`"
     url: "/projects/signal"

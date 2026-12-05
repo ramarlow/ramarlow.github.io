@@ -8,8 +8,10 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'dark' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
+h1.page__title { font-size: $type-size-3; }
+
 .page__content {
-  font-size: 0.85em;
+  font-size: 0.84em;
   line-height: 1.5;
 
   h2 {
@@ -19,19 +21,29 @@ search: false
   }
 
   h3 {
-    font-size: 1.1em;
+    font-size: 1em;
     margin: 1.2em 0 0.1em;
-    .unbold { font-weight: normal; }
   }
 
   p  { margin: 0 0 0.4em; }
   ul { margin: 0.2em 0 0.6em; }
   li { margin-bottom: 0.2em; }
-  .float-right { float: right; }
+  .float-right { 
+    float: right; 
+    margin: 0 0 0 0.2em;
+  }
 
   table { font-size: 1em; }
   code { 
     color: mix($warning-color, $text-color, 60%);
     font-weight: bold;
+    white-space: nowrap;
+  }
+
+  figcaption { 
+    font-size: 1em;
+    font-family: $sans-serif;
+    text-align: center;
+
   }
 }
