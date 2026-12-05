@@ -22,8 +22,12 @@ Bachelor of Science, Mechanical Engineering, May 2025
 * **Coursework:** Mechatronics, Design of Machine Elements, Polymer Processing, Kinematics/Dynamics/Control of Robotic Manipulators
 
 ## **Experience**
-### [**Dropzone Robotics**](https://dropzonerobotics.com/){:target="_blank"},{::} Pasadena, CA{:.unbold}
-[*Mechanical Design Intern (Part Time)*](/roles/dropzone) {::} Sep 2026 - Present{:.float-right}
+Pasadena, CA
+{: .float-right}
+### [**Dropzone Robotics**](https://dropzonerobotics.com/){:target="_blank"}
+Sep 2026 - Present
+{: .float-right}
+[*Mechanical Design Intern (Part Time)*](/roles/dropzone)
 * Prepared feasibility, risk, and failure mode analyses for phase I and II SBIR/STTR contracts and new proposals
 * Owned electromechanical design, documentation, and system testing of mobile swarm robots for patient transport
 
