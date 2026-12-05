@@ -1,19 +1,21 @@
-
+---
+search: false
+---
 
 @charset "utf-8";
 
 .page__content {
-  font-size: $type-size-6;
+  font-size: 0.75em;
   line-height: 1.5;
 
   h2 {
-    font-size: $type-size-4;
+    font-size: 1.25em;
     padding-bottom: 0.25em;
     margin: 1.6em 0 0.6em;
   }
 
   h3 {
-    font-size: $type-size-5;
+    font-size: 1em;
     margin: 1.2em 0 0.1em;
     .unbold { font-weight: normal; }
   }
