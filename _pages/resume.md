@@ -74,13 +74,13 @@ Bachelor of Science, Mechanical Engineering, May 2025
 * Architected and built a custom PCB to hold LEDs, battery charging, ESP32, IMU, and UART/SPI connections
 
 ## **Skills**
-|    |    |
-| :--| :--|
-|**Design/Analysis**|DFM, GD&T, FMEA, FEA, Electrical Schematics, PCB Design, Component Selection, Sheet Metal|
-|**Software**|SolidWorks, Onshape, Inventor, KiCad, Minitab, Excel, LabVIEW, OpenSim, [EES](https://fchartsoftware.com/ees/){:target="_blank"}, LaTeX|
-|**Programming**|Python, Matlab, Java, C++, R, Arduino, ROS, ROS2, Docker, Linux|
-|**Tools**|Shop Machines, 3D Printing, Soldering, Oscilloscope, Welding, Metal Casting, Glassworking|
-|**Foreign Languages**|English, Mandarin Chinese|
+|     |     |
+| :-- | :-- |
+| **Design/Analysis** | DFM, GD&T, FMEA, FEA, Electrical Schematics, PCB Design, Component Selection, Sheet Metal |
+| **Software** | SolidWorks, Onshape, Inventor, KiCad, Minitab, Excel, LabVIEW, OpenSim, [EES](https://fchartsoftware.com/ees/){:target="_blank"}, LaTeX |
+| **Programming** | Python, Matlab, Java, C++, R, Arduino, ROS, ROS2, Docker, Linux |
+| **Tools** | Shop Machines, 3D Printing, Soldering, Oscilloscope, Welding, Metal Casting, Glassworking |
+| **Foreign Languages** | English, Mandarin Chinese |
 
 ## **Activities**
 **[ASME X1 Robotics](https://www.asmebruins.com/x1){:target="_blank"}** (Power Systems Member), UCLA, 2025 - 2026<br />
