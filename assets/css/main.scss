@@ -4,6 +4,10 @@ search: false
 
 @charset "utf-8";
 
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'dark' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
 .page__content {
   font-size: 0.75em;
   line-height: 1.5;
@@ -25,6 +29,3 @@ search: false
   li { margin-bottom: 0.2em; }
   .float-right { float: right; }
 }
-
-@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'dark' }}"; // skin
-@import "minimal-mistakes"; // main partials
