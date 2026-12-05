@@ -11,12 +11,12 @@ This page has a lot of links. The [pdf](assets/R%20Marlow%20Resume%20F26.pdf){:t
 {: .notice--warning}
 
 ## **Education**
-**University of California, Los Angeles**<br />
+### **University of California, Los Angeles**
 Master of Science, Mechanical Engineering, expected June 2027
 * **GPA:** 3.96/4.0
 * **Coursework:** Bionic System Design, Linear Optimal Control, Flexures, Soft Structures/Robots, Biological Oscillation/System Modeling
 
-**University of Wisconsin-Madison**<br />
+### **University of Wisconsin-Madison**
 Bachelor of Science, Mechanical Engineering, May 2025
 * **GPA:** 4.0/4.0
 * **Coursework:** Mechatronics, Design of Machine Elements, Polymer Processing, Kinematics/Dynamics/Control of Robotic Manipulators
@@ -74,8 +74,8 @@ Bachelor of Science, Mechanical Engineering, May 2025
 * Architected and built a custom PCB to hold LEDs, battery charging, ESP32, IMU, and UART/SPI connections
 
 ## **Skills**
-| | |
-|-|-|
+|    |    |
+| :--| :--|
 |**Design/Analysis**|DFM, GD&T, FMEA, FEA, Electrical Schematics, PCB Design, Component Selection, Sheet Metal|
 |**Software**|SolidWorks, Onshape, Inventor, KiCad, Minitab, Excel, LabVIEW, OpenSim, [EES](https://fchartsoftware.com/ees/){:target="_blank"}, LaTeX|
 |**Programming**|Python, Matlab, Java, C++, R, Arduino, ROS, ROS2, Docker, Linux|
