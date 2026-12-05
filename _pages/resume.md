@@ -74,6 +74,7 @@ Bachelor of Science, Mechanical Engineering, May 2025
 * Architected and built a custom PCB to hold LEDs, battery charging, ESP32, IMU, and UART/SPI connections
 
 ## **Skills**
+
 |     |     |
 | :-- | :-- |
 | **Design/Analysis** | DFM, GD&T, FMEA, FEA, Electrical Schematics, PCB Design, Component Selection, Sheet Metal |
