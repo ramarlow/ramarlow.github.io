@@ -4,25 +4,24 @@ layout: single
 permalink: /resume
 toc: false
 author_profile: true
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-4
 classes: wide
 ---
 This page has a lot of links. The [pdf](assets/R%20Marlow%20Resume%20F26.pdf){:target="_blank"} version might be easier to print or parse.
+{: .notice--warning}
 
-### **Education**
-___
+## **Education**
 **University of California, Los Angeles**<br />
 Master of Science, Mechanical Engineering, expected June 2027
 * **GPA:** 3.96/4.0
-* **Coursework:** Bionic System Design, Linear Optimal Control, Flexures, Soft Structures/Robots
+* **Coursework:** Bionic System Design, Linear Optimal Control, Flexures, Soft Structures/Robots, Biological Oscillation/System Modeling
 
 **University of Wisconsin-Madison**<br />
 Bachelor of Science, Mechanical Engineering, May 2025
 * **GPA:** 4.0/4.0
-* **Coursework:** Mechatronics, Design of Machine Elements, Kinematics/Dynamics/Control of Robotic Manipulators
+* **Coursework:** Mechatronics, Design of Machine Elements, Polymer Processing, Kinematics/Dynamics/Control of Robotic Manipulators
 
-### **Experience**
-___
+## **Experience**
 [**Dropzone Robotics**](https://dropzonerobotics.com/){:target="_blank"}, Pasadena, CA<br />
 [*Mechanical Design Intern (Part Time)*](/roles/dropzone), Sep 2026 - Present
 * Prepared feasibility, risk, and failure mode analyses for phase I and II SBIR/STTR contracts and new proposals
@@ -57,8 +56,7 @@ ___
 * Designed high-throughput, non-destructive stiffness test fixtures and ran 2000+ trials to measure climate-controlled behavior of composite endoscope components, decreasing cycle time by ~40% (2 min)
 * Originated product demonstration tools for compact pneumatic control, achieving long-term adoption by leadership
 
-### **Projects**
-___
+## **Projects**
 [**Mars Rover Science Payload**](/projects/seniordes), *Capstone Design for [Wisconsin Robotics](https://www.wisconsinrobotics.org){:target="_blank"}*
 * Built and iterated a remotely operated soil auger for mobile subsurface sampling in the University Rover Challenge
 * Established, met, and validated weight, power, and space constraints based on competition rules and client input
@@ -75,18 +73,18 @@ ___
 * Implemented simple gesture and orientation recognition using an IMU sensor and ESP32 microcontroller 
 * Architected and built a custom PCB to hold LEDs, battery charging, ESP32, IMU, and UART/SPI connections
 
-### **Skills**
-___
-**Design/Analysis**:&ensp;&ensp;DFM, GD&T, FMEA, FEA, Electrical Schematics, PCB Design, Component Selection, Sheet Metal<br />
-**Software**:&ensp;&ensp;SolidWorks, Onshape, Inventor, KiCad, Minitab, Excel, LabVIEW, OpenSim, [EES](https://fchartsoftware.com/ees/){:target="_blank"}, LaTeX<br />
-**Programming**:&ensp;&ensp;Python, Matlab, Java, C++, R, Arduino, ROS, ROS2, Docker, Linux<br />
-**Tools**:&ensp;&ensp;Shop Machines, 3D Printing, Soldering, Oscilloscope, Welding, Metal Casting, Glassworking<br />
-**Foreign Languages**:&ensp;&ensp;Mandarin Chinese
+## **Skills**
+| | |
+|-|-|
+|**Design/Analysis**|DFM, GD&T, FMEA, FEA, Electrical Schematics, PCB Design, Component Selection, Sheet Metal|
+|**Software**|SolidWorks, Onshape, Inventor, KiCad, Minitab, Excel, LabVIEW, OpenSim, [EES](https://fchartsoftware.com/ees/){:target="_blank"}, LaTeX|
+|**Programming**|Python, Matlab, Java, C++, R, Arduino, ROS, ROS2, Docker, Linux|
+|**Tools**|Shop Machines, 3D Printing, Soldering, Oscilloscope, Welding, Metal Casting, Glassworking|
+|**Foreign Languages**|English, Mandarin Chinese|
 
-### **Activities**
-___
+## **Activities**
 **[ASME X1 Robotics](https://www.asmebruins.com/x1){:target="_blank"}** (Power Systems Member), UCLA, 2025 - 2026<br />
-**[Silicon Valley Bicycle Exchange](https://bikex.org){:target="_blank"}** [Volunteer Mechanic/Mentor](/roles/bikex), 2022 - Present<br />
+**[Silicon Valley Bicycle Exchange](https://bikex.org){:target="_blank"}** [(Volunteer Mechanic/Mentor)](/roles/bikex), 2022 - Present<br />
 **[Wisconsin Robotics](https://www.wisconsinrobotics.org){:target="_blank"}** (Outreach Subteam Lead, Mechanical Advisor), UW-Madison, 2021 - 2025<br />
 **UW MadMakers**, UW-Madison, 2021 - 2022<br />
 **FTC Robotics**, Team 14078, 2018 - 2021<br />
