@@ -30,12 +30,12 @@ h1.page__title { font-size: $type-size-3; }
   li { margin-bottom: 0.2em; }
   .float-right { 
     float: right; 
-    margin: 0 0 0 0.2em;
+    margin: 0 0 0 0;
   }
 
   table { font-size: 1em; }
   code { 
-    color: mix($warning-color, $text-color, 60%);
+    color: mix($warning-color, $text-color, 75%);
     font-weight: bold;
     white-space: nowrap;
   }

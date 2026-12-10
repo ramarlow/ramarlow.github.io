@@ -11,7 +11,7 @@ header:
           url: "resume"
         - label: "LinkedIn"
           url: "https://www.linkedin.com/in/robert-marlow-301779222/"
-        - label: "Research"
+        - label: "Research Lab"
           url: "https://www.mohalalab.org/"
 excerpt: "I'm Robert, a mechanical engineering MS student at UCLA. I'm interested in all sorts of robots, medical devices, controls, and mechatronics. These are some of my past experiences and projects."
 feature_row_0:
@@ -49,7 +49,7 @@ feature_row_1:
   - image_path: /assets/images/b3-finished.jpg
     image_caption: "Fall 2025-Spring 2026"
     title: "Sphere Robot"
-    excerpt: "The ASME club at UCLA does a bunch of fun projects every year, one of which was a non-copyright-specific spherical robot with a dome shaped head. I joined the power systems team and helped out designing and building the electronics inside the body and head. `Power Management` `Motor Selection` `Mechatronics`"
+    excerpt: "The ASME club at UCLA does a bunch of fun projects every year, one of which was a non-copyright-specific spherical robot with a dome shaped head. I joined the power systems team and helped out designing and building the electronics inside the body and head. `Power Management` `Motor Selection` `Mechatronics` `Mentorship`"
     url: "/projects/b3"
     btn_label: "Read More"
     btn_class: "btn--warning"
@@ -65,7 +65,7 @@ feature_row_1:
   - image_path: /assets/images/drill-collage.png
     image_caption: "Fall 2024-Spring 2025"
     title: "Mars Rover Drill"
-    excerpt: "For our capstone design project, some robotics teammates and I have been designing the soil extraction and testing capabilities for a competitive mock-Mars rover. `Requirements Development` `Motor Selection` `Reliability Testing` `Subsystem Integration` `Iterative Prototyping`"
+    excerpt: "For our capstone design project, some robotics teammates and I have designed the soil extraction and testing capabilities for a competitive mock-Mars rover. `Requirements Development` `Motor Selection` `Reliability Testing` `Subsystem Integration` `Iterative Prototyping` `Client Communication`"
     url: "/projects/seniordes"
     btn_label: "Read More"
     btn_class: "btn--warning"
@@ -89,7 +89,7 @@ feature_row_1:
   - image_path: /assets/images/dalek-both.png
     image_caption: "Fall 2023"
     title: "Line Following Dalek"
-    excerpt: "To introduce new Wisconsin Robotics Outreach members to mechatronics concepts and prototyping tools I prepared a set of lesson plans for building a simple line following robot during our first couple weeks, then built my own as an example. `Team Leadership` `Lesson Planning` `FDM Printing`"
+    excerpt: "To introduce new Wisconsin Robotics Outreach members to mechatronics concepts and prototyping tools I prepared a set of lesson plans for building a simple line following robot during our first couple weeks, then built my own as an example. `Team Leadership` `Lesson Planning` `FDM Printing` `Mentorship`"
     url: "/projects/dalek"
     btn_label: "Read More"
     btn_class: "btn--warning"
