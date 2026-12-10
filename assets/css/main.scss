@@ -29,21 +29,20 @@ h1.page__title { font-size: $type-size-3; }
   ul { margin: 0.2em 0 0.6em; }
   li { margin-bottom: 0.2em; }
   .float-right { 
-    float: right; 
+    float: right; // used on resume page for dates/locations
     margin: 0 0 0 0;
   }
 
-  table { font-size: 1em; }
-  code { 
+  table { font-size: 1em; } // table in resume looks too small
+  code { // i mostly use inline code in the skills tags so having it stand out a little is nice
     color: mix($warning-color, $text-color, 75%);
     font-weight: bold;
     white-space: nowrap;
   }
 
-  figcaption { 
+  figcaption { // i don't really like the default small serif styling
     font-size: 1em;
     font-family: $sans-serif;
     text-align: center;
-
   }
 }

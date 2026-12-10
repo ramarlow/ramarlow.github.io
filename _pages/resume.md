@@ -2,7 +2,7 @@
 title: Resume
 layout: single
 permalink: /resume
-toc: false
+toc: true
 author_profile: true
 last_modified_at: 2026-12-4
 classes: wide
