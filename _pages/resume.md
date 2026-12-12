@@ -4,7 +4,7 @@ layout: single
 permalink: /resume
 toc: false
 author_profile: true
-last_modified_at: 2026-12-4
+last_modified_at: 2026-12-12
 classes: wide
 ---
 This page has a lot of links. The [pdf](assets/R%20Marlow%20Resume%20F26.pdf){:target="_blank"} version might be easier to print or parse.
